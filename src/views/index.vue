@@ -2,17 +2,11 @@
   <div class="home">
     <section class="hero-panel">
       <div class="hero-copy">
-        <h1>RuoYi-Vue-Plus 控制台</h1>
+        <h1>平台基座 控制台</h1>
         <p>
-          企业级后台管理系统 重写 RuoYi-Vue 所有功能 集成 Sa-Token、Mybatis-Plus、WarmFlow、SpringDoc、Hutool、OSS
+          企业级后台管理系统 集成 Sa-Token、Mybatis-Plus、WarmFlow、SpringDoc、Hutool、OSS
           等组件
         </p>
-        <div class="hero-actions">
-          <el-button type="primary" @click="goTarget('https://gitee.com/dromara/RuoYi-Vue-Plus')">查看源码</el-button>
-          <el-button plain @click="goTarget('https://plus-doc.dromara.org/#/ruoyi-vue-plus/changlog')">
-            更新日志
-          </el-button>
-        </div>
       </div>
     </section>
 
@@ -34,12 +28,6 @@
             </div>
             <div class="product-tags">
               <el-tag v-for="tag in product.tags" :key="tag" effect="plain">{{ tag }}</el-tag>
-            </div>
-            <div class="product-actions">
-              <el-button type="primary" plain @click="goTarget(product.primaryUrl)">
-                {{ product.primaryLabel }}
-              </el-button>
-              <el-button plain @click="goTarget(product.secondaryUrl)">{{ product.secondaryLabel }}</el-button>
             </div>
           </article>
         </div>
@@ -67,14 +55,14 @@
 <script setup name="Index" lang="ts">
 const products = [
   {
-    name: 'RuoYi-Vue-Plus',
+    name: '平台基座',
     version: 'v6.1.0',
     summary: '面向分布式集群场景的后台管理系统，保持现有业务接口与权限逻辑，适合先完成前端壳升级。',
     tags: ['Vue 3', 'Element Plus', 'Spring Boot', 'Sa-Token'],
     primaryLabel: '访问 GitHub',
-    primaryUrl: 'https://github.com/dromara/RuoYi-Vue-Plus',
+    primaryUrl: 'https://github.com/dromara/平台基座',
     secondaryLabel: '查看更新日志',
-    secondaryUrl: 'https://plus-doc.dromara.org/#/ruoyi-vue-plus/changlog'
+    secondaryUrl: 'https://plus-doc.dromara.org/#/平台基座/changlog'
   },
   {
     name: 'RuoYi-Cloud-Plus',

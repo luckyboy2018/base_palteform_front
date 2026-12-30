@@ -73,7 +73,6 @@
             <img :src="userStore.avatar" class="user-avatar" />
             <div class="avatar-meta">
               <span class="avatar-name">{{ displayName }}</span>
-              <span class="avatar-role">Workspace</span>
             </div>
             <el-icon class="avatar-arrow"><caret-bottom /></el-icon>
           </div>

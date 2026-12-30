@@ -1,8 +1,8 @@
 {
   "$schema": "https://json.schemastore.org/package",
-  "name": "ruoyi-vue-plus",
+  "name": "平台基座",
   "version": "6.1.0",
-  "description": "RuoYi-Vue-Plus后台管理系统",
+  "description": "平台基座后台管理系统",
   "license": "MIT",
   "author": "LionLi",
   "repository": {
